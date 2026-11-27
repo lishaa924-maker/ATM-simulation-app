@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <title>Document</title>
+</head>
+<body>
+    
+  <div class="atm">
+    <section class="head">
+        <h1>Bank ATM</h1>
+         
+        
+    </section>
+    
+    <section class="atm-top"></section>
+
+    <section class="screen">
+     <h3>Your balance is 5000</h3>
+     <span class="balance"></span>
+     <p class="alerts">
+        <span class="warning"></span>
+        <span class="attempts"></span>
+
+     </p>
+    </section>
+
+  </div>
+
+  <section class="atm-bottom">
+    <div class="user-buttons">
+        <button onclick="withdraw()" class="withdraw-btn">withdraw</button>
+
+        <input type="number" class="input-amount" placeholder="$00.00">
+
+        <button onclick="deposit()" class="deposit-btn">deposit</button>
+
+
+    </div>
+
+  </section>
+
+  <section class="atm-base">
+   <button onclick="receipt()">Reciepts</button>
+  </section>
+
+
+
+
+
+
+
+    <script src="./app.js"></script>
+</body>
+</html>
